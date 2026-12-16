@@ -6,7 +6,6 @@
   </picture>
 </p>
 
-<h1 align="center">MD Shohan</h1>
 <h3 align="center">ASPIRING CLOUD &amp; DEVOPS ENGINEER</h3>
 <p align="center"><strong>☁️ CLOUD INFRASTRUCTURE&nbsp; · &nbsp;🏗️ INFRASTRUCTURE AS CODE&nbsp; · &nbsp;🔁 CI/CD&nbsp; · &nbsp;📦 CONTAINERS&nbsp; · &nbsp;☸️ KUBERNETES&nbsp; · &nbsp;📊 OBSERVABILITY</strong></p>
 
