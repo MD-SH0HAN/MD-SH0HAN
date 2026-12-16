@@ -1,139 +1,167 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Dark%20Header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="Light%20Header.svg" />
-    <img src="Light%20Header.svg" width="100%" alt="MD Shohan — DevOps Engineering" />
-  </picture>
-</p>
-
-<h3 align="center">ASPIRING DEVOPS ENGINEER</h3>
-<p align="center"><strong>CI/CD AUTOMATION · CLOUD INFRASTRUCTURE · CONTAINERS · OBSERVABILITY</strong></p>
+<h1 align="center">MD Shohan</h1>
+<h3 align="center">ASPIRING CLOUD &amp; DEVOPS ENGINEER</h3>
+<p align="center"><strong>CLOUD INFRASTRUCTURE · INFRASTRUCTURE AS CODE · CI/CD · CONTAINERS · KUBERNETES · OBSERVABILITY</strong></p>
 
 <p align="center">
   <a href="https://md-sh0han.github.io/PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-Explore-0A101F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore portfolio" /></a>
   &nbsp;
-  <a href="https://github.com/MD-SH0HAN/PORTFOLIO"><img src="https://img.shields.io/badge/DevOps_Projects-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="View DevOps projects" /></a>
+  <a href="https://github.com/MD-SH0HAN/PORTFOLIO"><img src="https://img.shields.io/badge/Engineering_Projects-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="View engineering projects" /></a>
   &nbsp;
   <a href="mailto:mohammad.and.shohan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" /></a>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;·&nbsp;
-  <a href="#devops-focus">DevOps Focus</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#cloud-and-devops-engineering-focus">Engineering Focus</a> &nbsp;·&nbsp;
+  <a href="#featured-engineering-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#technology-toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="#engineering-practices">Practices</a> &nbsp;·&nbsp;
+  <a href="#engineering-principles">Principles</a> &nbsp;·&nbsp;
   <a href="#learning-roadmap">Learning</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
 </p>
 
 ---
 
-## About Me
+## About
 
-I'm **MD Shohan**, a **Computer Science & Engineering undergraduate at Bangladesh University**, based in Bangladesh, and building my career toward **DevOps Engineering**.
+I'm **MD Shohan**, a **Computer Science & Engineering undergraduate at Bangladesh University**, based in Bangladesh, and building my career toward **Cloud & DevOps Engineering**.
 
-I'm interested in the engineering practices that make software delivery reliable and repeatable: **CI/CD automation, Linux and networking, cloud infrastructure, Infrastructure as Code, containers, Kubernetes, monitoring, and deployment security**.
+I'm interested in designing reliable cloud foundations and improving the way software is built, delivered, deployed, and operated. My current technical focus is **AWS cloud infrastructure, Terraform, Linux and networking, CI/CD automation, containers, Kubernetes, GitOps, security, and observability**.
 
-I learn by building and documenting practical projects. My repositories show the implementation, configuration, validation approach, and current limitations of each project. I clearly distinguish locally runnable work and source-ready infrastructure from services that have actually been deployed.
+I learn by building, testing, and documenting practical projects. My portfolio distinguishes between locally runnable implementations, source-controlled infrastructure and deployment configurations, and services that have actually been deployed. I aim to make each project's scope, validation, and limitations clear.
 
-- 🎯 **Career goal:** Build the skills and practical experience required for an entry-level DevOps Engineer role.
+- 🎯 **Career direction:** Entry-level Cloud & DevOps Engineering.
 - 🎓 **Education:** BSc in Computer Science & Engineering — Bangladesh University.
-- 🌏 **Based in:** Bangladesh.
-- ⚙️ **Primary interests:** CI/CD, automation, cloud infrastructure, containers, Kubernetes, and observability.
-- 🧪 **Portfolio focus:** A local observability lab and source-controlled delivery, infrastructure, and Kubernetes configurations.
+- 🌏 **Location:** Bangladesh.
+- ☁️ **Current cloud focus:** Amazon Web Services (AWS).
+- ⚙️ **Engineering interests:** Cloud infrastructure, Infrastructure as Code, CI/CD, containers, Kubernetes, GitOps, and observability.
+- 🧪 **Portfolio work:** A local observability lab, a container-image CI workflow, Terraform infrastructure foundations, and Kubernetes delivery configurations.
 
-> **My approach:** Understand the system, automate repeatable tasks, validate changes, apply secure defaults, observe runtime behavior, and document the result.
+> **Engineering approach:** Understand the system, design the infrastructure, automate repeatable work, validate changes, secure the delivery path, observe runtime behavior, and document the results.
 
-## DevOps Focus
+## Cloud and DevOps Engineering Focus
 
-I am developing practical capability across the software delivery lifecycle:
+Cloud Engineering and DevOps Engineering solve connected parts of the same delivery problem. I am developing skills across both: building and managing the infrastructure that applications depend on, and creating repeatable workflows to build, release, deploy, and observe those applications.
 
-| DevOps area | Tools and concepts in my work or learning path |
+| Engineering area | Focus and technologies represented in my work or learning path |
 |---|---|
-| **Source control and scripting** | Git, Python, Linux, Bash |
-| **CI/CD and release automation** | GitHub Actions, automated tests, container builds, release workflows |
-| **Containers and registries** | Docker, Docker Compose, GitHub Container Registry (GHCR) |
-| **Cloud and Infrastructure as Code** | AWS, Terraform, VPC, IAM, ECR |
-| **Orchestration and packaging** | Kubernetes, Kustomize, Helm |
-| **GitOps and deployment management** | Argo CD, declarative configuration, immutable image references |
-| **Security and supply-chain checks** | Trivy, image scanning, CycloneDX SBOM, RBAC, least privilege |
-| **Monitoring and observability** | Prometheus, Grafana, metrics, alert rules, health checks |
-| **Reliability foundations** | Testing, resource controls, probes, disruption budgets, recovery thinking |
+| **Cloud architecture** | AWS fundamentals, VPC design, public and private subnets, Availability Zones, IAM, and ECR |
+| **Infrastructure as Code** | Terraform, infrastructure configuration, reusable and reviewable change workflows |
+| **Linux and networking** | Linux administration, Bash, processes, permissions, TCP/IP, DNS, HTTP/HTTPS, and troubleshooting |
+| **CI/CD and release engineering** | GitHub Actions, automated tests, container builds, security checks, and release workflows |
+| **Containers and registries** | Docker, Docker Compose, and GitHub Container Registry (GHCR) |
+| **Container orchestration** | Kubernetes, Kustomize, Helm, workload configuration, probes, and resource management |
+| **GitOps and deployment management** | Argo CD, declarative configuration, automated-sync settings, and immutable image references |
+| **Cloud-native security** | IAM and least privilege, non-root containers, image scanning, CycloneDX SBOMs, RBAC, and network policies |
+| **Observability and reliability** | Prometheus, Grafana, metrics, alert rules, health checks, and reliability fundamentals |
 
-The table describes technologies represented in my projects or learning path; it does not imply production experience with every tool.
+**Scope note:** These areas represent a combination of current portfolio implementations, source-controlled configurations, and active learning. They do not imply production experience or deployment of every listed technology.
 
-## Featured Projects
+## Featured Engineering Projects
 
-These projects are selected to show how I am learning the DevOps workflow—from building and validating an application to packaging, infrastructure configuration, deployment patterns, and observability.
+The projects below demonstrate how I am developing capability across **cloud infrastructure, platform configuration, software delivery, and operations**. They are grouped by engineering responsibility, and each status statement describes what is currently available—not what I intend to claim as completed.
 
-### 1. Observability Reference Lab
+### Cloud Infrastructure and Platform Engineering
 
-[**View project source**](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory)
-
-A locally runnable reference service and monitoring setup containing:
-
-- Python HTTP API and automated tests.
-- Dockerfile and Docker Compose configuration.
-- Prometheus metrics and alert rules.
-- Provisioned Grafana dashboard.
-
-**Status:** Local reference implementation. Docker Compose run instructions are included; this is not presented as a production service.
-
-### 2. Container Image CI Workflow
-
-[**View GitHub Actions workflow**](https://github.com/MD-SH0HAN/PORTFOLIO/blob/main/.github/workflows/laboratory-image.yml)
-
-A source-controlled pipeline designed to demonstrate:
-
-- API test execution.
-- Container image build.
-- Trivy vulnerability scanning gate.
-- CycloneDX SBOM generation.
-- GHCR publication step and image digest output.
-
-**Status:** Workflow source is included. Successful remote registry publication has not been verified, so I do not claim a completed release.
-
-### 3. Kubernetes Workload Baseline
-
-[**View Kubernetes configurations**](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/deploy/kubernetes)
-
-Kubernetes deployment configuration with operational and security considerations:
-
-- Kustomize base and environment overlays.
-- Startup/readiness/liveness probe configuration where applicable.
-- CPU and memory requests and limits.
-- Non-root security context and read-only root filesystem.
-- RBAC, Horizontal Pod Autoscaler, PodDisruptionBudget, and NetworkPolicy.
-
-**Status:** Source-ready configuration. No live cluster deployment is claimed.
-
-### 4. AWS Infrastructure with Terraform
+#### 1. AWS Infrastructure Foundation with Terraform
 
 [**View Terraform source**](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/infrastructure/terraform)
 
-An infrastructure foundation covering:
+An Infrastructure as Code foundation covering:
 
 - Multi-Availability Zone VPC layout.
 - Public and private subnet configuration.
 - Amazon ECR repository with scan-on-push and lifecycle policy.
 - Explicitly opt-in NAT and EKS resources.
 
-**Status:** Source-ready Terraform. It has not been applied to an AWS account.
+**Status:** Source-ready Terraform configuration. It has not been applied to an AWS account.
 
-### Additional DevOps and Delivery Work
+#### 2. Kubernetes Workload Baseline
 
-| Project | What it contains | Status |
+[**View Kubernetes configurations**](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/deploy/kubernetes)
+
+Kubernetes workload configuration with operational and security considerations:
+
+- Kustomize base and environment overlays.
+- Startup, readiness, and liveness probes where applicable.
+- CPU and memory requests and limits.
+- Non-root security context and read-only root filesystem.
+- RBAC, Horizontal Pod Autoscaler, PodDisruptionBudget, and NetworkPolicy.
+
+**Status:** Source-ready configuration. No live cluster deployment is claimed.
+
+### DevOps, Delivery, and Observability Engineering
+
+#### 3. Container Image CI Workflow
+
+[**View GitHub Actions workflow**](https://github.com/MD-SH0HAN/PORTFOLIO/blob/main/.github/workflows/laboratory-image.yml)
+
+A source-controlled pipeline designed to demonstrate a responsible container build and release process:
+
+- API test execution.
+- Container image build.
+- Trivy vulnerability-scanning gate.
+- CycloneDX Software Bill of Materials (SBOM) generation.
+- GHCR publication step and image-digest output.
+
+**Status:** Workflow source is included. Successful publication to a remote registry has not been verified, so I do not claim a completed release.
+
+#### 4. Observability Reference Lab
+
+[**View project source**](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory)
+
+A locally runnable reference application and monitoring environment containing:
+
+- Python HTTP API and automated tests.
+- Dockerfile and Docker Compose configuration.
+- Prometheus metrics and alert rules.
+- Provisioned Grafana dashboard.
+
+**Status:** Local reference implementation. Docker Compose run instructions are included. It is not presented as a production service.
+
+### Additional Cloud and DevOps Work
+
+| Project | Engineering scope | Current status |
 |---|---|---|
 | [Helm Chart](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/deploy/helm/laboratory-api) | Parameterized workload chart, probes, security settings, autoscaling, disruption budget, NetworkPolicy, and values schema | Source-ready; chart lint/render is configured in CI; no cluster release claimed |
-| [Argo CD GitOps Application](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/deploy/gitops) | Argo CD Application for the Helm chart, automated sync, prune, self-heal, and content-digest image pinning support | Source-ready; no live Argo CD sync claimed |
-| [Portfolio Website](https://md-sh0han.github.io/PORTFOLIO/) · [Source](https://github.com/MD-SH0HAN/PORTFOLIO) | Project documentation, case studies, architecture explanations, and portfolio presentation | Built static website |
+| [Argo CD GitOps Application](https://github.com/MD-SH0HAN/PORTFOLIO/tree/main/projects/laboratory/deploy/gitops) | Argo CD Application for the Helm chart, automated sync, prune, self-heal, and content-digest image-pinning support | Source-ready; no live Argo CD synchronization claimed |
+| [Portfolio Website](https://md-sh0han.github.io/PORTFOLIO/) · [Source](https://github.com/MD-SH0HAN/PORTFOLIO) | Technical documentation, project case studies, architecture explanations, and portfolio presentation | Built static website |
 
-<sub>**Project status is intentional:** locally runnable means it can be run in a local environment; source-ready means configuration is present but not necessarily deployed; workflow source does not prove a successful remote release.</sub>
+### How the project components fit together
+
+The diagram below is a **conceptual map of the components represented across the portfolio**. It is not a claim that every stage is currently integrated into one live, end-to-end environment.
+
+```mermaid
+flowchart TB
+  subgraph DELIVERY[Application delivery workflow]
+    SRC[Application source and tests] --> CI[GitHub Actions workflow]
+    CI --> BUILD[Container image build]
+    BUILD --> SCAN[Trivy image scan]
+    SCAN --> SBOM[CycloneDX SBOM]
+    SBOM --> REG[GHCR publication step]
+  end
+
+  subgraph CLOUD[Cloud infrastructure foundation]
+    TF[Terraform configuration] --> VPC[AWS VPC and subnet layout]
+    TF --> ECR[Amazon ECR configuration]
+  end
+
+  subgraph DEPLOY[Workload and GitOps configuration]
+    KUS[Kustomize base and overlays]
+    HELM[Helm chart]
+    ARGO[Argo CD Application configuration]
+    ARGO -. references chart .-> HELM
+  end
+
+  subgraph OBS[Local observability lab]
+    API[Python API] --> PROM[Prometheus]
+    PROM --> GRAF[Grafana]
+  end
+```
 
 ## Technology Toolkit
 
-I organize my toolkit by how each technology currently appears in my work. **These categories are more meaningful than treating every badge as the same level of proficiency.**
+I group tools by how they currently appear in my work. A tool listed in a configuration repository is not automatically a claim of production proficiency.
 
 ### Used in current portfolio implementations
 
@@ -172,31 +200,32 @@ I organize my toolkit by how each technology currently appears in my work. **The
   <img src="https://img.shields.io/badge/SRE_&_Reliability-44546A?style=flat-square" alt="SRE and reliability" />
 </p>
 
-## Engineering Practices
+## Engineering Principles
 
-The practices I want my DevOps work to demonstrate are:
+The practices I aim to demonstrate in my cloud and DevOps work are:
 
-- **Automate repeatable work:** use scripts and pipelines to reduce manual, error-prone steps.
-- **Keep infrastructure reviewable:** define infrastructure and deployment configuration as code and track changes in Git.
-- **Build and release responsibly:** test changes, scan images, generate software bills of materials, and prefer immutable artifact references.
-- **Apply secure defaults:** use least privilege, non-root containers, explicit network boundaries, and avoid exposing secrets.
-- **Make systems observable:** use metrics, health checks, dashboards, and actionable alert rules.
-- **Plan for failure:** consider resource limits, readiness, disruption, recovery, and safe cleanup.
-- **Document honestly:** state what was tested, what is configured, what is running, and what remains to be done.
+- **Design infrastructure deliberately:** understand networking, identity, availability, security boundaries, and cost before deploying resources.
+- **Treat infrastructure as code:** keep infrastructure and deployment changes reviewable, version-controlled, and repeatable.
+- **Automate the delivery lifecycle:** use CI workflows to test, build, scan, package, and prepare software releases consistently.
+- **Secure the software supply chain:** apply least privilege, scan container images, generate SBOMs, and prefer traceable immutable artifacts.
+- **Build secure workloads:** use non-root execution, read-only filesystems where appropriate, resource controls, RBAC, and explicit network policies.
+- **Make systems observable:** use metrics, health checks, dashboards, and actionable alerts to understand runtime behavior.
+- **Design for failure and recovery:** consider readiness, resource limits, disruption, safe cleanup, and recovery procedures.
+- **Document evidence honestly:** distinguish what is implemented, tested, configured, deployed, and still in progress.
 
 ## Learning Roadmap
 
-My current development priorities follow the DevOps lifecycle:
+My learning priorities follow the foundations needed to design, deliver, and operate cloud-hosted applications:
 
-1. **Linux and systems:** command line, processes, permissions, services, filesystems, Bash, and troubleshooting.
-2. **Networking:** TCP/IP, DNS, HTTP/HTTPS, TLS, routing, ports, and network troubleshooting.
-3. **Automation and CI/CD:** Python, Bash, Git workflows, pipeline design, test automation, and release practices.
-4. **Cloud and IaC:** AWS fundamentals, IAM, VPC networking, Terraform state/modules, and cost-aware infrastructure.
-5. **Containers and Kubernetes:** image fundamentals, container security, workloads, services, probes, resources, Helm, and Kustomize.
-6. **GitOps and delivery security:** Argo CD, image scanning, SBOMs, artifact traceability, and deployment controls.
+1. **Cloud and infrastructure foundations:** AWS core services, IAM, VPC networking, Availability Zones, and cost-aware design.
+2. **Linux and networking:** processes, permissions, services, filesystems, Bash, TCP/IP, DNS, HTTP/HTTPS, TLS, and troubleshooting.
+3. **Infrastructure as Code:** Terraform state, modules, variable design, plan review, and safe infrastructure lifecycle management.
+4. **CI/CD and release engineering:** Git workflows, pipeline design, automated testing, container builds, artifact versioning, and release controls.
+5. **Containers and orchestration:** image fundamentals, container security, Kubernetes workloads, services, probes, resources, Helm, and Kustomize.
+6. **GitOps and cloud-native security:** Argo CD, image scanning, SBOMs, artifact traceability, IAM, and deployment controls.
 7. **Observability and reliability:** metrics, logs, traces, alert quality, SLIs/SLOs, incident response, and recovery exercises.
 
-I aim to build depth in the fundamentals and demonstrate progress through working, documented projects—not simply add more tools to a badge collection.
+My goal is to build depth in the fundamentals and demonstrate progress through working, reproducible, and documented engineering projects—not simply add more tools to a badge collection.
 
 ## GitHub Activity
 
@@ -220,57 +249,19 @@ I aim to build depth in the fundamentals and demonstrate progress through workin
     <img src="./profile/top-langs-light.svg" alt="Most-used programming languages" height="180" />
   </picture>
 </p>
-<p align="center"><em>Learn deliberately. Build reproducibly. Operate responsibly. Make developers more effective.</em></p>
 
-## Connect With Me
+<p align="center"><em>Design reliable cloud foundations. Automate software delivery. Operate with confidence.</em></p>
+
+## Connect
 
 <p align="center">
-  <a href="mailto:mohammad.and.shohan@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="https://github.com/MD-SH0HAN"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   &nbsp;
-  <a href="https://github.com/MD-SH0HAN">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://md-sh0han.github.io/PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
   &nbsp;
-  <a href="https://outlook.office.com/mail/deeplink/compose?to=mohammad.and.shohan%40outlook.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" />
-  </a>
+  <a href="mailto:mohammad.and.shohan@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  &nbsp;
+  <a href="https://outlook.office.com/mail/deeplink/compose?to=mohammad.and.shohan%40outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" /></a>
 </p>
 
-<p align="center">
-  <i>Open to DevOps opportunities, technical discussions, and collaboration.</i>
-</p>
-
-
-## Social
-
-<p align="center">
-  <a href="https://discord.com/users/1221600292915773468">
-    <img src="https://cdn.simpleicons.org/discord/5865F2" width="35" height="35" alt="Discord" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.reddit.com/user/MD-SH0HAN/">
-    <img src="https://cdn.simpleicons.org/reddit/FF4500" width="35" height="35" alt="Reddit" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/_md.shohan_/">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.facebook.com/mohammad.and.shohan">
-    <img src="https://cdn.simpleicons.org/facebook/0866FF" width="35" height="35" alt="Facebook" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.threads.com/@_md.shohan_">
-    <img src="https://cdn.simpleicons.org/threads/8B8B8B" width="35" height="35" alt="Threads" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.twitch.tv/md_shohan">
-    <img src="https://cdn.simpleicons.org/twitch/9146FF" width="35" height="35" alt="Twitch" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.tumblr.com/md-shohan">
-    <img src="https://cdn.simpleicons.org/tumblr/36465D" width="35" height="35" alt="Tumblr" />
-  </a>
-</p>
+<p align="center"><em>Open to entry-level Cloud &amp; DevOps opportunities, technical discussions, and engineering collaboration.</em></p>
